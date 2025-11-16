@@ -1,0 +1,10 @@
+{
+    "id": "INV-2025-000123",
+    "date": "2025-11-16",
+    "currency": "EUR",
+    "qty": 1,
+    "amount": "1000.00",
+    "description": "EPP Forum 2025 – Registration",
+    "supplier": { "name": "European Pricing Platform (EPP)" },
+    "customer": { "name": "ACME Corporation" }
+}
